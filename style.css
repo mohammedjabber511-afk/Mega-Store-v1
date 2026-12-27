@@ -1,0 +1,141 @@
+body{
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    background-color: #f4f6f9;
+}
+
+.Hero-Card{
+    width: 700px;
+    margin: auto;
+    padding: 30px;
+    background-color: white;
+    border-radius: 15px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+    transition: 0.3s;
+    border-width: 4px;
+    border-style: solid;
+    border-color: blue;
+    text-align: center;
+}
+
+.Categories-Cards{
+    padding: 15px;
+    width: 250px;
+    background-color: white;
+    border: 4px solid black;
+    border-radius: 12px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+    text-align: center;
+}
+
+.Categories-Cards:hover{
+    transform: translateY(-8px) scale(1.02);
+}
+
+.Flex{
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+    text-align: center;
+}
+
+.Products-Cards{
+    padding: 15px;
+    width: 250px;
+    background-color: white;
+    border: 4px solid red;
+    border-radius: 20px;
+    box-shadow: 5px 5px 15px rgba(0,0,0,0.2);
+    transition: transform 0.3s;
+    text-align: center;
+}
+
+.Products-Cards:hover{
+    transform: translateY(-8px) scale(1.02);
+}
+
+span{
+    color: blue;
+    font-weight: bold;
+}
+
+a{
+    color: crimson;
+}
+
+a:hover{
+    text-decoration: underline;
+}
+
+.Hero-HR{
+    width: 350px;
+    margin: auto;
+}
+
+footer{
+    text-align: center;
+    font-weight: bold;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+.LEFT1{
+    margin: 0px;
+    width: 200px;
+}
+
+.LEFT2{
+    margin: 0px;
+    width: 205px;
+}
+
+.LEFT3{
+    margin: 0px;
+    width: 110px;
+}
+
+.LEFT4{
+    margin: 0px;
+    width: 130px;
+}
+
+.LEFT5{
+    margin:0px;
+    width: 175px;
+}
+
+.LEFT6{
+    margin: 0px;
+    width: 225px;
+}
+
+.LEFT7{
+    margin: 0px;
+    width: 190px;
+}
+
+.LEFT8{
+    margin: 0px;
+    width: 190px;
+}
+
+.LEFT9{
+    margin: 0;
+    width: 210px;
+}
+
+.LEFT10{
+    margin: 0px;
+    width: 210px;
+}
+
+button{
+    border-radius: 15px;
+    background-color: black;
+    color: white;
+}
+
+button:hover{
+    background-color:#333;
+    cursor:pointer;
+}
